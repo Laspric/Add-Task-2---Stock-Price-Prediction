@@ -5,7 +5,7 @@
 - **Features Used:** Open, High, Low, Volume
 - **Tools:** yfinance, Pandas, Scikit-learn, Matplotlib, NumPy
 - **Key Results:**
-  - MAE: (paste your value here)
-  - RMSE: (paste your value here)
+  - MAE: 0.64
+  - RMSE: 0.78
 - **Key Finding:** Linear Regression performs well for short-term stock prediction
   when given same-day market features
